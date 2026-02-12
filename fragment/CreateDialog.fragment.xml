@@ -1,0 +1,58 @@
+<Dialog id="createDialog" title="Create Product" xmlns="sap.m">
+    
+    <VBox id="_IDGenVBox" class="sapUiSmallMargin" width="100%">
+
+        <!-- Product ID -->
+        <Input
+            id="createId"
+            placeholder="Product ID"
+            type="Number" />
+
+        <!-- Name -->
+        <Input
+            id="createName"
+            placeholder="Name" />
+
+        <!-- Description -->
+        <Input
+            id="createDesc"
+            placeholder="Description" />
+
+        <!-- Price -->
+        <Input
+            id="createPrice"
+            placeholder="Price"
+            type="Number" />
+
+        <!-- Rating -->
+        <Input
+            id="createRating"
+            placeholder="Rating (1-5)"
+            type="Number" />
+
+        <!-- Release Date -->
+        <DatePicker
+            id="DP1"
+            placeholder="Release Date"
+            displayFormat="medium"
+            valueFormat="yyyy-MM-dd" />
+
+    </VBox>
+
+    <!-- SAVE -->
+    <beginButton>
+        <Button id="_IDGenButton4"
+            text="Save"
+            type="Emphasized"
+            press="onCreateSave" />
+    </beginButton>
+
+    <!-- CANCEL -->
+    <endButton>
+        <Button id="_IDGenButton5"
+            text="Cancel"
+            press="onDialogCancel" />
+    </endButton>
+
+</Dialog>
+

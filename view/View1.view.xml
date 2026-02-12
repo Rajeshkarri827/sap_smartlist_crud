@@ -1,0 +1,66 @@
+<mvc:View
+    controllerName="naruto.smartlistcrud.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:smartList="sap.ui.comp.smartlist"
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar">
+
+    <Page id="page" title="Products">
+
+        <smartFilterBar:SmartFilterBar
+            id="smartFilterBar"
+            entitySet="Products">
+
+        </smartFilterBar:SmartFilterBar>
+
+
+        <Toolbar id="_IDGenToolbar">
+            <Button id="_IDGenButton1" text="Create" press="onCreate"/>
+            <Button id="_IDGenButton2" text="Update" press="onUpdate"/>
+            <Button id="_IDGenButton3" text="Delete" press="onDelete"/>
+        </Toolbar>
+
+
+        <smartList:SmartList
+            id="ProductSmartList"
+            entitySet="Products"
+            header="Product List"
+            showRowCount="true"
+            showFullScreenButton="true"
+            enableAutoBinding="true"
+            selectFields="ID,Name,Description,ReleaseDate,Rating,Price">
+
+            <smartList:listItemTemplate>
+                <ObjectListItem id="_IDGenObjectListItem"
+                    title="{Name}"
+                    number="{Price}"
+                    numberUnit="USD"
+                    intro="Product ID: {ID}"
+                    type="Active"
+                    press=".onItemPress">
+
+                    <attributes>
+                        <ObjectAttribute id="_IDGenObjectAttribute"
+                            title="Description"
+                            text="{Description}" />
+
+                        <ObjectAttribute id="_IDGenObjectAttribute1"
+                            title="Release Date"
+                            text="{
+                                path: 'ReleaseDate',
+                                type: 'sap.ui.model.type.Date',
+                                formatOptions: { style: 'medium' }
+                            }" />
+
+                        <ObjectAttribute id="_IDGenObjectAttribute2"
+                            title="Rating"
+                            text="{Rating}" />
+                    </attributes>
+
+                </ObjectListItem>
+            </smartList:listItemTemplate>
+
+        </smartList:SmartList>
+
+    </Page>
+</mvc:View>

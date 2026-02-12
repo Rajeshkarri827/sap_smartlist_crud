@@ -1,0 +1,48 @@
+<Dialog id="updateDialog" title="Update Product" xmlns="sap.m">
+
+    <VBox id="_IDGenVBox1" class="sapUiSmallMargin" width="100%">
+
+        <!-- Name -->
+        <Input
+            id="editName"
+            value="{Name}"
+            placeholder="Name" />
+
+        <!-- Description -->
+        <Input
+            id="editDesc"
+            value="{Description}"
+            placeholder="Description" />
+
+        <!-- Price -->
+        <Input
+            id="editPrice"
+            value="{Price}"
+            type="Number"
+            placeholder="Price" />
+
+        <!-- Rating -->
+        <Input
+            id="editRating"
+            value="{Rating}"
+            type="Number"
+            placeholder="Rating (1-5)" />
+
+    </VBox>
+
+    <!-- UPDATE -->
+    <beginButton>
+        <Button id="_IDGenButton6"
+            text="Update"
+            type="Emphasized"
+            press="onEditSave" />
+    </beginButton>
+
+    <!-- CANCEL -->
+    <endButton>
+        <Button id="_IDGenButton7"
+            text="Cancel"
+            press="onDialogCancel" />
+    </endButton>
+
+</Dialog>
